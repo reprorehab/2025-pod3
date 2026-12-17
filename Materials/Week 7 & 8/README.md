@@ -17,21 +17,21 @@ ${\color{red} Below\space\ is \space\ our \space\ research \space OBJECTIVE:}$ <
 
 ## Pod 3 Playground
 The following files are codebooks that <ins>we actively worked on in weeks 7 & 8</ins>. This might help jog your memory on the decisions we took along the way and the progress we made.
-1) [Week_7&8_Workbook.IPYNB format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Workbook.ipynb)
+1) [Week_7&8_Workbook.IPYNB format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Workbook.ipynb)
 
-2) [Week_7&8_Workbook.PDF format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Workbook.pdf)
+2) [Week_7&8_Workbook.PDF format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Workbook.pdf)
 
-3) [Week_7&8_Workbook.R format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Workbook.r)
+3) [Week_7&8_Workbook.R format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Workbook.r)
 
 ## Solution Codebooks
 The following files are codebooks with <ins>the complete solutions and detailed annotations</ins>. Also contains additional data wrangling, plotting, and statistics that we did not have a chance to get to in weeks 7 & 8. Recommended if you want to go further with the analysis of these data.
-1) [Week_7&8_Codebook.IPYNB format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Codebook.ipynb)
+1) [Week_7&8_Codebook.IPYNB format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Codebook.ipynb)
 
-2) [Week_7&8_Codebook.PDF format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Codebook.pdf)
+2) [Week_7&8_Codebook.PDF format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Codebook.pdf)
 
-3) [Week_7&8_Codebook.R format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Codebook.r)
+3) [Week_7&8_Codebook.R format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%207%20%26%208/Week%207%20%26%208%20-%20Codebook.r)
 <br>
 
 ![#006400](https://placehold.co/15x15/006400/006400.png)
 ${\color{green} Below \space\ is \space\ the \space\ ANSWER \space\ to \space\ our \space\ research \space\ question:}$ <br>
-The [figures folder](https://github.com/rinivarg/ReproRehab2024-Pod3/tree/main/Materials/Week%207%20%26%208/figures) contains the fruit of our labors -- the plots to visually compare across the 3 sessions.
+The [figures folder](https://github.com/reprorehab/2025-pod3/tree/main/Materials/Week%207%20%26%208/figures) contains the fruit of our labors -- the plots to visually compare across the 3 sessions.

@@ -1,9 +1,9 @@
 
-1) [Week_6.IPYNB format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%206/Week%206%20-%20Codebook.ipynb)
+1) [Week_6.IPYNB format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%206/Week%206%20-%20Codebook.ipynb)
 
-2) [Week_6.PDF format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%206/Week%206%20-%20Codebook.pdf)
+2) [Week_6.PDF format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%206/Week%206%20-%20Codebook.pdf)
 
-3) [Week_6.R format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%206/Week%206%20-%20Codebook.r)
+3) [Week_6.R format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%206/Week%206%20-%20Codebook.r)
 
 **Useful Links:**<br>
 1) Start your own codebook on Google Colab here: https://colab.research.google.com

@@ -1,9 +1,9 @@
 
-1) [Week_1.IPYNB format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%201/Week%201%20-%20Codebook.ipynb)
+1) [Week_1.IPYNB format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%201/Week%201%20-%20Codebook.ipynb)
 
-2) [Week_1.PDF format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%201/Week%201%20-%20Codebook.pdf)
+2) [Week_1.PDF format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%201/Week%201%20-%20Codebook.pdf)
 
-3) [Week_1.R format](https://github.com/rinivarg/ReproRehab2024-Pod3/blob/main/Materials/Week%201/Week%201%20-%20Codebook.r)
+3) [Week_1.R format](https://github.com/reprorehab/2025-pod3/blob/main/Materials/Week%201/Week%201%20-%20Codebook.r)
 
 
 **Useful Links:** (also embedded in the notebooks)<br>

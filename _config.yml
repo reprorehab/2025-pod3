@@ -2,7 +2,7 @@ title: Pod 3 - Advanced R
 author: Rini Varghese & Andrew Hooyman
 
 execute:
-  execute_notebooks: cache
+  execute_notebooks: "off"
 
 logo: ReproRehab-06_square_Pod3.png
 
@@ -11,7 +11,7 @@ logo: ReproRehab-06_square_Pod3.png
 copyright: "2024"
 
 repository:
-  url: https://github.com/rinivarg/ReproRehab-Pod3
+  url: https://github.com/reprorehab/2025-pod3
   branch: main
   path_to_book: .
 
