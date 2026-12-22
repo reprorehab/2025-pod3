@@ -60,6 +60,12 @@ You've probably heard by now about GitHub for sharing your code and data, but it
 
 ---
 
+## TA Project
+
+- [Google Colab & GitHub Tutorial](ta-projects/colab-github-tutorial/) (`Example_Colab.ipynb`) — Walkthrough on using Google Colab and saving notebooks to GitHub, by Andrew Hooyman (originally from [`hooymana/ReproRehab_2025_Tutorial`](https://github.com/hooymana/ReproRehab_2025_Tutorial)).
+
+---
+
 ## License
 
 Unless otherwise noted, materials in this repository are licensed under [CC-BY-4.0](LICENSE).
